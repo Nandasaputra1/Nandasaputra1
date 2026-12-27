@@ -16,7 +16,7 @@ Mahasiswa aktif di Universitas Pamulang dengan prodi Teknik Informatika, yang me
 ![](https://github-profile-trophy.vercel.app/?username=Nandasaputra1&theme=tokyonight&no-frame=true&no-bg=false&margin-w=4)
 
 ### ✍️ Random Dev Quote
-![](hii)
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=Nandasaputra1&limit=5&theme=tokyonight&combine_all_yearly_contributions=true)
